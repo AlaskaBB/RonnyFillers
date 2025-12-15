@@ -1,0 +1,164 @@
+html {
+    scrollbar-width: none;
+}
+
+
+body {
+    background-image: url('file:///C:/Users/darki/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/vscode%20projects/Mywebsite/img/back.png');
+    background-color: #F8F8FF;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    height: 100%;
+    font-family: "BBH Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    box-shadow: 0 0 40px 10px rgb(199, 199, 199);
+    border-radius: 0.5em;
+    background-color: #F8F8FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1em;
+    height: 5em;
+    padding: 0 4em;
+    margin-bottom: 5em;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+a {
+    margin-right: 10em;
+    color: rgb(0, 0, 0);
+    text-decoration-color: #D10601;
+}
+
+.logo img {
+    height: 4em;
+    transition: transform .5s;
+}
+
+.logo img:hover {
+    cursor: pointer;
+    transition: transform .5s;
+    transform: scale(1.5);
+}
+
+.squareleft {
+    background-color: rgb(0, 0, 0);
+    color: #F8F8FF;
+    width: 60em;
+    height: 31.7em;
+    margin-left: 2em;
+    border-radius: 1em;
+    padding: 4em;
+}
+
+.squareleft > h1, p {
+    gap: 2em;
+}
+
+.myimg {
+    border-radius: 1em;
+    height: 40em;
+}
+
+.front {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5em;
+}
+
+.title {
+    margin-bottom: 2em;
+}
+
+.about_me {
+    transition: transform .5s;
+}
+
+.about_me:hover {
+    cursor: pointer;
+    transition: transform .5s;
+    transform: scale(2) translatex(-3em);
+}
+
+.myimgs {
+    transition: transform .5s;
+}
+
+.myimgs:hover {
+    cursor: pointer;
+    transition: transform .5s;
+    transform: scale(2) translatex(3em);
+}
+
+.titleimgCont {
+    display: flex;
+    justify-content: center;
+}
+
+.logo:hover {
+    animation: buddy 2s linear;
+    animation-iteration-count: infinite;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+
+.TgF {
+    font-size:0.7em;
+    position: absolute;
+    right: 2em;
+    gap: 1em;
+    display: flex;
+    flex-direction: row;
+}
+
+.MyTGCont {
+    transition: transform .5s;
+    width:fit-content;
+}
+
+.MyTGCont:hover {
+    transition: transform .5s;
+    transform: scaleX(2) translate(1.4em);
+    transform-origin: center;
+}
+
+.MYFaverrCont {
+    width:fit-content;
+    transition: transform .5s;
+}
+
+.MYFaverrCont:hover {
+    transition: transform .5s;
+    transform: scaleX(2) translate(1.4em);
+    transform-origin: center;
+}
+  
+@keyframes buddy {
+    0% {
+        transform:none;
+    }
+    33% {
+        transform: rotate(20deg);
+    }
+    66% {
+        transform: rotate(-20deg);  
+    }
+    100% {
+        transform: none;
+    }
+}
